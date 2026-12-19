@@ -1,4 +1,4 @@
-# Estudios de vivienda: España (1844 estudios abiertos de Aptología)
+# Estudios de vivienda: España (1845 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-espana-d8191/
 
@@ -1306,6 +1306,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en León (España) vs San Pedro Garza García (México): San Pedro Garza García (México) es 4,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-d8191/comparar-venta-leon-es-vs-san-pedro-garza-garcia-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-san-pedro-garza-garcia-mx> |
 | [Venta en León (España) vs San Pedro Tlaquepaque (México): León (España) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-d8191/comparar-venta-leon-es-vs-san-pedro-tlaquepaque-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-san-pedro-tlaquepaque-mx> |
 | [Venta en León (España) vs San Rafael (Argentina): León (España) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-d8191/comparar-venta-leon-es-vs-san-rafael-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-san-rafael-ar> |
+| [Venta en León (España) vs Santa Clara del Mar (Argentina): León (España) es 3,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-d8191/comparar-venta-leon-es-vs-santa-clara-del-mar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-santa-clara-del-mar-ar> |
 | [Venta en León (España) vs Santa Rosa (Brasil): León (España) es 4,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-d8191/comparar-venta-leon-es-vs-santa-rosa-br.html) | <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-santa-rosa-br> |
 | [Venta en León (España) vs Santiago (República Dominicana): León (España) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-d8191/comparar-venta-leon-es-vs-santiago-do.html) | <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-santiago-do> |
 | [Venta en León (España) vs Santo André (Brasil): León (España) es 2,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-espana-d8191/comparar-venta-leon-es-vs-santo-andre-br.html) | <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-santo-andre-br> |
